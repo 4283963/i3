@@ -1,0 +1,15 @@
+{
+  "name": "container-monitor-land",
+  "version": "1.0.0",
+  "description": "Land-based central server for container monitoring",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js"
+  },
+  "dependencies": {
+    "better-sqlite3": "^9.4.3",
+    "express": "^4.18.2",
+    "cors": "^2.8.5",
+    "fs-extra": "^11.2.0"
+  }
+}
